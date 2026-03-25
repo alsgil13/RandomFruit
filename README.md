@@ -17,7 +17,6 @@ Um aplicativo web interativo desenvolvido em React para sortear frutas de forma 
 - **TypeScript** - Superset tipado do JavaScript
 - **Vite** - Build tool e servidor de desenvolvimento ultrarrápido
 - **CSS3** - Estilos modernos com variáveis CSS e animações
-- **ESLint** - Linter para manter a qualidade do código
 
 ## 📋 Pré-requisitos
 
@@ -121,26 +120,3 @@ Desenvolvido com ❤️ usando React e TypeScript.
 ---
 
 **Divirta-se sorteando frutas!** 🎲🍓
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
