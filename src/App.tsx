@@ -59,7 +59,7 @@ function App() {
         // Remove o destaque após 2 segundos
         setTimeout(() => {
           setHighlightedIndex(-1)
-        }, 2000)
+        }, 5000)
       }, animationDuration)
     }
   }
